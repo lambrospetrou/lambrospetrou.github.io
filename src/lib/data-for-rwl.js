@@ -9,6 +9,61 @@
 // };
 const DataList = [
   {
+    url: "https://www.warpstream.com/blog/have-your-cake-and-fetch-it-too?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "Have Your Cake and Fetch It Too: Making Reads 43% Cheaper in WarpStream",
+    author: "Yusuf Birader",
+    dateListed: "2026-12-08T10:00:00.000Z",
+  },
+  {
+    url: "https://martinfowler.com/articles/patterns-of-distributed-systems/?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "Catalog of Patterns of Distributed Systems",
+    author: "Unmesh Joshi",
+    dateListed: "2026-12-08T09:50:00.000Z",
+    tags: ["favourite"],
+  },
+  {
+    url: "https://archil.com/storage-space?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "Every storage system is the same system - Caches, disks, databases, buckets and archives are all the same thing with different knobs turned. Here’s a map of seventeen of them, and what it looks like when the knobs are yours.",
+    author: "Hunter Leath",
+    dateListed: "2026-12-08T09:45:00.000Z",
+  },
+  {
+    url: "https://valkey.io/blog/from-skiplist-to-b+tree/?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "From Skiplists to B+ Trees: Making Valkey Sorted Sets More Memory Efficient",
+    author: "Rain Valentine, Dragos Andriciuc",
+    dateListed: "2026-12-08T09:40:00.000Z",
+  },
+  {
+    url: "https://planetscale.com/blog/anatomy-of-a-postgres-search-engine?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "Anatomy of a (Postgres) search engine",
+    author: "Patrick Reynolds, Eric Ridge",
+    dateListed: "2026-12-08T09:35:00.000Z",
+  },
+  {
+    url: "https://aresluna.org/ui-style-guides/?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "UI style guides",
+    author: "Marcin Wichary",
+    dateListed: "2026-12-08T09:30:00.000Z",
+  },
+  {
+    url: "https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "Writing as a thinking tool",
+    author: "Murat Demirbas (Distributolog)",
+    dateListed: "2026-12-08T09:25:00.000Z",
+  },
+  {
+    url: "https://aboard.com/the-web-is-more-than-enough/?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "The Web Is More Than Enough",
+    author: "Paul Ford",
+    dateListed: "2026-12-08T09:20:00.000Z",
+  },
+  {
+    url: "https://github.com/pithings/unkernel?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "unkernel - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+    author: "Pooya Parsa (pi0)",
+    dateListed: "2026-12-08T08:30:00.000Z",
+  },
+  {
     url: "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
     title: "Type errors cost our coding agents under 1% of their time",
     author: "Irina Nazarova",
