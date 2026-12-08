@@ -9,6 +9,12 @@
 // };
 const DataList = [
   {
+    url: "https://code.openark.org/blog/presentations?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
+    title: "presentations for database migrations - vitess - PlanetScale",
+    author: "Shlomi Noach",
+    dateListed: "2026-12-08T10:20:00.000Z",
+  },
+  {
     url: "https://www.warpstream.com/blog/have-your-cake-and-fetch-it-too?utm_source=lambrospetrou_com&utm_medium=read_watch_listen_page&utm_campaign=rwl",
     title: "Have Your Cake and Fetch It Too: Making Reads 43% Cheaper in WarpStream",
     author: "Yusuf Birader",
